@@ -1,0 +1,13 @@
+feature_set,model,macro_f1,n_features
+combined,histgb,0.7142581004827641,15
+combined,lightgbm,0.7133553574862942,15
+combined,rf,0.7102521150917641,15
+combined,logreg,0.6325050136947307,15
+expression,rf,0.562732489133834,7
+expression,lightgbm,0.5626853573111378,7
+expression,histgb,0.5573559320596023,7
+expression,logreg,0.5446479445371782,7
+structure,histgb,0.6159905977917614,8
+structure,lightgbm,0.6150523441498624,8
+structure,rf,0.5986969305573461,8
+structure,logreg,0.5103648768866099,8
